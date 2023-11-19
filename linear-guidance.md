@@ -1,0 +1,1 @@
+* Crossed roller bearings (high load capacity is not used in this application)
